@@ -77,7 +77,7 @@ Neural style transfer,  computer can do art too, not just art, but Picasso art.
 Furthermore, RNN is here to solve particular set of problems, _speech recognition, music synthesis, translation, NLP_.
 At the time I complete all these courses, this one is not available yet. May come back revisit again, or just start reading various frameworks and research papers.
 
-One more thing I like this course is that the interviews :)
+One more thing I like this course is that the interviews :)  
 Deep reinforcement learning
 
 
