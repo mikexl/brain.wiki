@@ -19,6 +19,7 @@ Latest research on capsule?
 
 #### mxnet  
 #### tensorflow  
+[here][tf_play] is the playground.
 ```
 docker run -it -p 8888:8888 tensorflow/tensorflow
 ```
@@ -35,3 +36,6 @@ Easiest way to do this together with spark
 docker run -it -p 8888:8888 -e ACCEPT_EULA=yes microsoft/mmlspark
 ```
 or else start an instance of deep learning virtual machine on azure
+
+
+[tf_play]: http://playground.tensorflow.org  
