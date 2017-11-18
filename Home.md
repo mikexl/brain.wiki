@@ -35,7 +35,9 @@ Easiest way to do this together with spark
 ```
 docker run -it -p 8888:8888 -e ACCEPT_EULA=yes microsoft/mmlspark
 ```
-or else start an instance of deep learning virtual machine on azure
+or else start an instance of _deep learning virtual machine_ on _azure_, 
+K80 may not be the latest GPU, but works charmingly though I have to bump up from NC6 -> NC12.
+Odd m$ft would give half of the GPU in NC6, cannot complain due to the low price tag.
 
 
 [tf_play]: http://playground.tensorflow.org  
