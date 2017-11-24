@@ -2,6 +2,10 @@ Welcome to the brain wiki!
 ===
 um, wiki wiki
 
+[deep learning .ai on youtube][dl_youtube]   
+[fast .ai on youtube][fast_youtube]  
+
+
 Linear and logistic regression are special case of neural network, when no activation function or sigmoid as activation function with single perceptron of three layer configuration. 
 
 hyperparameter tuning
@@ -41,3 +45,5 @@ Odd m$ft would give half of the GPU in NC6, cannot complain due to the low price
 
 
 [tf_play]: http://playground.tensorflow.org  
+[dl_youtube]: https://www.youtube.com/channel/UCcIXc5mJsHVYTZR1maL5l9w
+[fast_youtube]: https://www.youtube.com/user/howardjeremyp/videos
