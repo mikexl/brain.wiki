@@ -1,0 +1,6 @@
+
+* SGD
+* ADAGRAD
+* RMSPROP
+* ADAM
+* L-BFGS
